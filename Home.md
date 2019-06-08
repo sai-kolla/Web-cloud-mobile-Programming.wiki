@@ -21,6 +21,14 @@ I have installed the Webstorm application on the desktop
 * Created a remote repository and cloned it to local.
 ![](https://github.com/sai-kolla/Web-cloud-mobile-Programming/blob/master/ICP%201/Documentation/Creating%20and%20Cloning%20to%20local.png)
 
+* Creating Folders Source and documentation in local repository
+
+![](https://github.com/sai-kolla/Web-cloud-mobile-Programming/blob/master/ICP%201/Documentation/Creating%20Folders%20in%20local.png)
+
+* Pushing files from local repository to Remote repository
+
+![](https://github.com/sai-kolla/Web-cloud-mobile-Programming/blob/master/ICP%201/Documentation/Pushing%20Files%20to%20remote%20from%20local.png)
+
 **Git Shell**
 
 * Installed git shell on the desktop
