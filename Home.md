@@ -3,7 +3,7 @@
 Sai Nagarjuna Kolla
 
 Class ID: 06
-## 1st Syb task: Installing Webstorm
+## 1st Sub task: Installing Webstorm
 
 I have installed the Webstorm application on the desktop
 ![](https://github.com/sai-kolla/Web-cloud-mobile-Programming/blob/master/ICP%201/Documentation/Web%20storm%201.png)
