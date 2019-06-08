@@ -18,7 +18,10 @@ I have installed the Webstorm application on the desktop
 
 ![](https://github.com/sai-kolla/Web-cloud-mobile-Programming/blob/master/ICP%201/Documentation/Github%20Desktop.png)
 
+3rd sub Task:
+
 * Created a remote repository and cloned it to local.
+
 ![](https://github.com/sai-kolla/Web-cloud-mobile-Programming/blob/master/ICP%201/Documentation/Creating%20and%20Cloning%20to%20local.png)
 
 * Creating Folders Source and documentation in local repository
@@ -37,9 +40,6 @@ I have installed the Webstorm application on the desktop
 
 ![](https://github.com/sai-kolla/Web-cloud-mobile-Programming/blob/master/ICP%201/Documentation/Git%20bash%202.png)
 
-3rd Sub Task
-
-Documentation:
 
 **4th Sub Task:**
 
